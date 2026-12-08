@@ -1,0 +1,9 @@
+{
+  "format_version": 1,
+  "id": "app.bmwilliamsca.tank-bar",
+  "name": "Tank-Bar",
+  "version": "0.1.0",
+  "api_version": "27.14.0",
+  "description": "Best-of-3 turn-based artillery duel for the BUSY Bar front display with 9 weapons, destructible terrain, wind, supply drops, and CPU or 2-player modes.",
+  "author": "bmwilliamsca"
+}

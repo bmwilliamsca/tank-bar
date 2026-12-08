@@ -1,0 +1,13 @@
+{
+  "category": "games",
+  "short_description": "Best-of-3 tank artillery game with 9 weapons and wind",
+  "description": "Best-of-3 turn-based artillery duel for the BUSY Bar 72x16 front display. Aim with the rotary wheel, sweep power with OK, and fire 9 distinct weapons (Shell, Big, Dirt, Sniper, Nuke, Scatter, Bouncer, Digger, and Roller) across procedural terrain with dynamic wind, supply crates, VS CPU (Easy, Normal, Hard), and VS 2 Player modes.",
+  "changelog": "Initial release (v0.1.0): 9 weapons, destructible terrain, wind physics, supply crates, best-of-3 round scoring, custom sound effects, and VS CPU / VS 2 Player settings.",
+  "screenshots": [
+    "screenshots/front-20.png",
+    "screenshots/front-19.png"
+  ],
+  "back_screenshots": [
+    "screenshots/back-1.png"
+  ]
+}

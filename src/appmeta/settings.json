@@ -1,0 +1,25 @@
+{
+  "format_version": 1,
+  "version": 1,
+  "fields": {
+    "mode": {
+      "type": "enum",
+      "label": "Game Mode",
+      "default": "CPU",
+      "options": [
+        { "value": "CPU", "label": "VS CPU" },
+        { "value": "2P", "label": "VS 2 Player" }
+      ]
+    },
+    "difficulty": {
+      "type": "enum",
+      "label": "CPU Difficulty",
+      "default": "NORMAL",
+      "options": [
+        { "value": "EASY", "label": "Easy" },
+        { "value": "NORMAL", "label": "Normal" },
+        { "value": "HARD", "label": "Hard" }
+      ]
+    }
+  }
+}
