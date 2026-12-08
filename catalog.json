@@ -5,9 +5,13 @@
   "changelog": "Initial release (v0.1.0): 9 weapons, destructible terrain, wind physics, supply crates, best-of-3 round scoring, custom sound effects, and VS CPU / VS 2 Player settings.",
   "screenshots": [
     "screenshots/front-20.png",
-    "screenshots/front-19.png"
+    "screenshots/front-19.png",
+    "screenshots/front-23.png",
+    "screenshots/front-24.png"
   ],
   "back_screenshots": [
-    "screenshots/back-1.png"
+    "screenshots/back-1.png",
+    "screenshots/back-2.png",
+    "screenshots/back-3.png"
   ]
 }
